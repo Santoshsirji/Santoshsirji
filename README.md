@@ -29,7 +29,21 @@ PyTorch · LangChain · Hugging Face · Google Gemini
 **Tools & Platforms:**  
 Docker · Vercel · GitHub Actions · n8n · Twilio  
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rautsantosh&layout=compact)
+## 🧰 Core Languages I Use
+<!-- Curate this list yourself so it truly reflects you -->
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E)
+![Python](https://img.shields.io/badge/Python-3776AB)
+![SQL](https://img.shields.io/badge/SQL-3C3C3C)
+
+<!-- Private+public language chart generated nightly (see workflow below) -->
+<img src="./metrics-langs.svg" alt="Languages I code in (private+public)" width="600"/>
+
+## 🔭 Selected Repos (signal, not size)
+- [Cosmic Watchers](https://github.com/rautsantosh/cosmicwatchers) — Next.js · R3F · NASA NEO
+- [Chested](https://github.com/rautsantosh/chested) — PyTorch · Next.js
+- [TutorHub](https://github.com/rautsantosh/tutorhub) — Next.js · NextAuth · MongoDB
+
 
 ---
 

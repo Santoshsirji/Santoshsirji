@@ -66,9 +66,8 @@ Docker · Vercel · GitHub Actions · n8n · Twilio
 ---
 
 ## 📊 GitHub Stats
+![Santosh's GitHub stats](https://github-readme-stats.vercel.app/api?username=rautsantosh&show_icons=true&count_private=true&include_all_commits=true&theme=default)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rautsantosh&show_icons=true&theme=default)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=rautsantosh)
 
 
 ## 🌐 Connect With Me
